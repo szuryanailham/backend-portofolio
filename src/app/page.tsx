@@ -135,7 +135,7 @@ export default function Home() {
 
         {/* Tombol Download Resume */}
         <a
-          href="/resume-ilham-suryana.pdf"
+          href="/my-resume.pdf"
           download
           className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl
                bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-600
