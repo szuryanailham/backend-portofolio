@@ -9,6 +9,7 @@ import certificate2 from "../image/sertificate/Decoding-web-javascript.jpg";
 import certificate3 from "../image/sertificate/Freecodecamp_backend.png";
 import certificate4 from "../image/sertificate/Golang_basic.jpg";
 import certificate5 from "../image/sertificate/Winnership.jpg";
+import certificate7 from "../image/sertificate/besic javascript.jpg";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "@/components/ui/card";
 import certificate6 from "../image/sertificate/msib.jpeg";
 import porto1 from "../image/Porto/stokflow.png";
@@ -16,6 +17,7 @@ import porto2 from "../image/Porto/portofolio_1.png";
 import porto3 from "../image/Porto/skripsi.png";
 import porto4 from "../image/Porto/portofolio_3.png";
 import porto5 from "../image/Porto/portofolio_2.png";
+
 import { Button } from "@/components/ui/button";
 
 export default function Home() {
@@ -26,6 +28,7 @@ export default function Home() {
     { src: certificate4, alt: "Golang Basic Certificate" },
     { src: certificate5, alt: "Winnership Certificate" },
     { src: certificate6, alt: "MSIB Certificate" },
+    { src: certificate7, alt: "Hacker rank Javascript Basic" },
   ];
 
   const projects = [
@@ -228,11 +231,14 @@ export default function Home() {
           <h2 className="text-3xl font-bold text-center mb-4">My Certificates</h2>
           <p className="text-center text-muted-foreground mb-8">A showcase of my professional certifications and achievements.</p>
 
-          <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 justify-items-center">
+          {/* Masonry layout */}
+          <div className="columns-1 sm:columns-2 md:columns-3 gap-6">
             {certificates.map((cert, index) => (
-              <Zoom key={index}>
-                <Image src={cert.src} alt={cert.alt} width={500} height={350} className="rounded-lg cursor-zoom-in" />
-              </Zoom>
+              <div key={index} className="mb-6 break-inside-avoid">
+                <Zoom>
+                  <Image src={cert.src} alt={cert.alt} width={500} height={350} className="rounded-lg cursor-zoom-in w-full h-auto" />
+                </Zoom>
+              </div>
             ))}
           </div>
         </div>
