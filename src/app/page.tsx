@@ -1,6 +1,7 @@
 import Image from "next/image";
 import ImageProfile from "../image/ilham.png";
-import { SiLaravel, SiNestjs, SiNextdotjs, SiMysql, SiMongodb, SiExpress } from "react-icons/si";
+import { SiLaravel, SiNestjs, SiNextdotjs, SiMysql, SiMongodb, SiExpress, SiGmail } from "react-icons/si";
+import { FaInstagram, FaLinkedin, FaWhatsapp } from "react-icons/fa";
 import { Progress } from "@/components/ui/progress";
 import Zoom from "react-medium-image-zoom";
 import "react-medium-image-zoom/dist/styles.css";
@@ -10,6 +11,7 @@ import certificate3 from "../image/sertificate/Freecodecamp_backend.png";
 import certificate4 from "../image/sertificate/Golang_basic.jpg";
 import certificate5 from "../image/sertificate/Winnership.jpg";
 import certificate7 from "../image/sertificate/besic javascript.jpg";
+import certificate8 from "../image/sertificate/msib2.jpg";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "@/components/ui/card";
 import certificate6 from "../image/sertificate/msib.jpeg";
 import porto1 from "../image/Porto/stokflow.png";
@@ -21,6 +23,33 @@ import porto5 from "../image/Porto/portofolio_2.png";
 import { Button } from "@/components/ui/button";
 
 export default function Home() {
+  const contacts = [
+    {
+      name: "Gmail",
+      icon: <SiGmail />,
+      url: "szuryanailham090102@gmail.com",
+      color: "bg-red-500",
+    },
+    {
+      name: "Instagram",
+      icon: <FaInstagram />,
+      url: "https://instagram.com/iamsuryana_",
+      color: "bg-pink-500",
+    },
+    {
+      name: "LinkedIn",
+      icon: <FaLinkedin />,
+      url: "https://linkedin.com/in/ilhamsuryana",
+      color: "bg-blue-600",
+    },
+    {
+      name: "WhatsApp",
+      icon: <FaWhatsapp />,
+      url: "https://wa.me/6285853438903",
+      color: "bg-green-500",
+    },
+  ];
+
   const certificates = [
     { src: certificate1, alt: "Dicoding Web Beginner Certificate" },
     { src: certificate2, alt: "Dicoding Web JavaScript Certificate" },
@@ -29,6 +58,7 @@ export default function Home() {
     { src: certificate5, alt: "Winnership Certificate" },
     { src: certificate6, alt: "MSIB Certificate" },
     { src: certificate7, alt: "Hacker rank Javascript Basic" },
+    { src: certificate8, alt: "Transkip Nilai MSIB" },
   ];
 
   const projects = [
@@ -296,6 +326,27 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <div className="min-h-screen flex flex-col items-center justify-center p-6">
+        {/* Title CTA */}
+        <h1 className="text-4xl font-bold mb-8 text-white">Contact Me</h1>
+
+        {/* Social Buttons */}
+        <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
+          {contacts.map((contact) => (
+            <a
+              key={contact.name}
+              href={contact.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${contact.color} flex flex-col items-center justify-center rounded-2xl p-6 text-white text-3xl transition-transform duration-300 hover:scale-110 hover:rotate-6 shadow-lg`}
+            >
+              {contact.icon}
+              <span className="mt-2 text-base font-semibold">{contact.name}</span>
+            </a>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
