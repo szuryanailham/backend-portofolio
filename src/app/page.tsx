@@ -63,14 +63,14 @@ export default function Home() {
 
   const projects = [
     {
-      title: "Stokflow API",
+      title: "Stokflow APP",
       description: "MERN (MySQL, Express, React, Next, Prisma ORM)",
       shortDesc:
         "StockFlow is a streamlined web-based application meticulously designed to simplify stock management for Micro, Small, and Medium Enterprises (MSMEs). Forget the hassle of manual record-keeping; StockFlow empowers business owners and their teams to gain real-time clarity and control over their inventory, ensuring they never miss a sale due to unexpected stockouts.",
       image: porto1,
       github: "https://github.com/szuryanailham/StokFlow-API",
       docs: "https://www.notion.so/StockFlow-General-Documentation-of-MSME-Stock-Management-VERSION-1-0-224f6694a17c80719c59e5d94b918dc2?source=copy_link",
-      demo: "",
+      demo: "https://stokflow-frontend.vercel.app",
     },
     {
       title: "Learning Course Ruang Edit",
